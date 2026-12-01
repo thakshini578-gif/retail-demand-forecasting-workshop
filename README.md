@@ -23,4 +23,5 @@ Check: `dir` (Mac/Linux `ls`) must list `main.py` and `requirements.txt`, and `p
 ## Tests
 ```
 pytest
+Tested by Thakshini
 ```
