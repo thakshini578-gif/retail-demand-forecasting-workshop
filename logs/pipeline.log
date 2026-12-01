@@ -1,0 +1,42 @@
+2026-12-01 10:55:48,990 - RetailForecastPipeline - INFO - Starting Retail Demand Forecasting Pipeline
+2026-12-01 10:55:49,006 - RetailForecastPipeline - INFO - Data preprocessing completed
+2026-12-01 10:55:49,077 - RetailForecastPipeline - INFO - Features prepared and train/test split done
+2026-12-01 10:55:49,253 - RetailForecastPipeline - INFO - Model training and saving completed at models/random_forest.pkl
+2026-12-01 10:55:49,271 - RetailForecastPipeline - INFO - Model evaluation completed
+2026-12-01 10:55:49,325 - RetailForecastPipeline - INFO - Inference completed and predictions saved
+2026-12-01 10:55:49,325 - RetailForecastPipeline - INFO - Pipeline completed successfully
+2026-12-01 10:56:12,353 - RetailForecastPipeline - INFO - Starting Retail Demand Forecasting Pipeline
+2026-12-01 10:56:12,360 - RetailForecastPipeline - INFO - Data preprocessing completed
+2026-12-01 10:56:12,406 - RetailForecastPipeline - INFO - Features prepared and train/test split done
+2026-12-01 10:56:12,617 - RetailForecastPipeline - INFO - Model training and saving completed at models/random_forest.pkl
+2026-12-01 10:56:12,625 - RetailForecastPipeline - INFO - Model evaluation completed
+2026-12-01 10:56:12,657 - RetailForecastPipeline - INFO - Inference completed and predictions saved
+2026-12-01 10:56:12,657 - RetailForecastPipeline - INFO - Pipeline completed successfully
+2026-12-01 10:59:04,015 - RetailForecastPipeline - INFO - Starting Retail Demand Forecasting Pipeline
+2026-12-01 10:59:04,023 - RetailForecastPipeline - INFO - Data preprocessing completed
+2026-12-01 10:59:04,065 - RetailForecastPipeline - INFO - Features prepared and train/test split done
+2026-12-01 10:59:04,197 - RetailForecastPipeline - INFO - Model training and saving completed at models/random_forest.pkl
+2026-12-01 10:59:04,208 - RetailForecastPipeline - INFO - Model evaluation completed
+2026-12-01 10:59:04,253 - RetailForecastPipeline - INFO - Inference completed and predictions saved
+2026-12-01 10:59:04,253 - RetailForecastPipeline - INFO - Pipeline completed successfully
+2026-12-01 10:59:12,131 - RetailForecastPipeline - INFO - Starting Retail Demand Forecasting Pipeline
+2026-12-01 10:59:12,137 - RetailForecastPipeline - INFO - Data preprocessing completed
+2026-12-01 10:59:12,176 - RetailForecastPipeline - INFO - Features prepared and train/test split done
+2026-12-01 10:59:12,315 - RetailForecastPipeline - INFO - Model training and saving completed at models/random_forest.pkl
+2026-12-01 10:59:12,323 - RetailForecastPipeline - INFO - Model evaluation completed
+2026-12-01 10:59:12,366 - RetailForecastPipeline - INFO - Inference completed and predictions saved
+2026-12-01 10:59:12,367 - RetailForecastPipeline - INFO - Pipeline completed successfully
+2026-12-01 11:01:28,376 - RetailForecastPipeline - INFO - Starting Retail Demand Forecasting Pipeline
+2026-12-01 11:01:28,382 - RetailForecastPipeline - INFO - Data preprocessing completed
+2026-12-01 11:01:28,437 - RetailForecastPipeline - INFO - Features prepared and train/test split done
+2026-12-01 11:01:28,600 - RetailForecastPipeline - INFO - Model training and saving completed at models/random_forest.pkl
+2026-12-01 11:01:28,613 - RetailForecastPipeline - INFO - Model evaluation completed
+2026-12-01 11:01:28,659 - RetailForecastPipeline - INFO - Inference completed and predictions saved
+2026-12-01 11:01:28,659 - RetailForecastPipeline - INFO - Pipeline completed successfully
+2026-12-01 11:02:01,663 - RetailForecastPipeline - INFO - Starting Retail Demand Forecasting Pipeline
+2026-12-01 11:02:01,668 - RetailForecastPipeline - INFO - Data preprocessing completed
+2026-12-01 11:02:01,713 - RetailForecastPipeline - INFO - Features prepared and train/test split done
+2026-12-01 11:02:01,856 - RetailForecastPipeline - INFO - Model training and saving completed at models/random_forest.pkl
+2026-12-01 11:02:01,867 - RetailForecastPipeline - INFO - Model evaluation completed
+2026-12-01 11:02:01,910 - RetailForecastPipeline - INFO - Inference completed and predictions saved
+2026-12-01 11:02:01,910 - RetailForecastPipeline - INFO - Pipeline completed successfully
