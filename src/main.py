@@ -1,3 +1,4 @@
+# Main entry point for the forecasting pipeline
 from src.data_preprocessing import preprocess_run
 from src.feature_engineering import add_features, prepare_features
 from src.train_model import train_model
